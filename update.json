@@ -1,7 +1,7 @@
 {
- "version": "2.1469",
+ "version": "2.1470",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "OpenWeatherMap key: live validation, clouds tiles, clear reasons when a key is not active",
+ "notes": "Bolder OpenWeatherMap temperature colours, with Soft / Normal / Strong",
  "date": "2026-12-07"
 }
