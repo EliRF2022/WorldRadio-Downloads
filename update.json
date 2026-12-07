@@ -1,7 +1,7 @@
 {
- "version": "2.1471",
+ "version": "2.1473",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "Digital-voice audio (FreeDV/DMR/D-Star/RADE) now plays at its correct 8 kHz rate",
+ "notes": "Noise blanker rebuilt as a median (Hampel) impulse remover with a usable sensitivity range - it now removes about half the crashes at the default setting",
  "date": "2026-12-07"
 }
