@@ -1,7 +1,7 @@
 {
- "version": "2.1462",
+ "version": "2.1464",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "Weather Details fix, pressure/hourly/rain rows",
+ "notes": "Temperature map reads like Windy: vivid scale, borders + labels on top",
  "date": "2026-12-07"
 }
