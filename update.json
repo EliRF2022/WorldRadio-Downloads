@@ -1,7 +1,7 @@
 {
- "version": "2.1470",
+ "version": "2.1471",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "Bolder OpenWeatherMap temperature colours, with Soft / Normal / Strong",
+ "notes": "Digital-voice audio (FreeDV/DMR/D-Star/RADE) now plays at its correct 8 kHz rate",
  "date": "2026-12-07"
 }
