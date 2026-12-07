@@ -1,7 +1,7 @@
 {
- "version": "2.1464",
+ "version": "2.1469",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "Temperature map reads like Windy: vivid scale, borders + labels on top",
+ "notes": "OpenWeatherMap key: live validation, clouds tiles, clear reasons when a key is not active",
  "date": "2026-12-07"
 }
