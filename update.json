@@ -1,7 +1,7 @@
 {
- "version": "2.1473",
+ "version": "2.1484",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "Noise blanker rebuilt as a median (Hampel) impulse remover with a usable sensitivity range - it now removes about half the crashes at the default setting",
- "date": "2026-12-07"
+ "notes": "Temperature map: the whole world loads again (one 64x32 grid instead of four misaligned chunks), the place names are gone from the field, and moving the mouse shows the temperature under the cursor",
+ "date": "2026-12-08"
 }
