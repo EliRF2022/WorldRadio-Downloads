@@ -1,7 +1,7 @@
 {
- "version": "2.1487",
+ "version": "2.1488",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "Aircraft tracking fixed: the plane no longer vanishes while you follow it, and it no longer jumps backwards - the feed lag is compensated so the path stays straight",
+ "notes": "Update check fixed: it now asks GitHub for the newest release instead of a CDN-cached file, so the phone stops saying already up to date when a new build exists",
  "date": "2026-12-08"
 }
