@@ -1,7 +1,7 @@
 {
- "version": "2.1489",
+ "version": "2.1490",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "SkyListening and LiveATC now open in a scaled viewer on the phone - the whole page fits, with zoom buttons and an Outside button",
+ "notes": "ATC list: the distance, frequency and feed-count tags no longer overlap the airport name and the distance is in miles. Home weather card: the high/low and the overnight low now follow your Fahrenheit setting",
  "date": "2026-12-08"
 }
