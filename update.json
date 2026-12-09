@@ -1,7 +1,7 @@
 {
- "version": "2.1488",
+ "version": "2.1489",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "Update check fixed: it now asks GitHub for the newest release instead of a CDN-cached file, so the phone stops saying already up to date when a new build exists",
+ "notes": "SkyListening and LiveATC now open in a scaled viewer on the phone - the whole page fits, with zoom buttons and an Outside button",
  "date": "2026-12-08"
 }
