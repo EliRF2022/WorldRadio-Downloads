@@ -1,7 +1,7 @@
 {
- "version": "2.1484",
+ "version": "2.1487",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "Temperature map: the whole world loads again (one 64x32 grid instead of four misaligned chunks), the place names are gone from the field, and moving the mouse shows the temperature under the cursor",
+ "notes": "Aircraft tracking fixed: the plane no longer vanishes while you follow it, and it no longer jumps backwards - the feed lag is compensated so the path stays straight",
  "date": "2026-12-08"
 }
