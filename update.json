@@ -1,7 +1,7 @@
 {
- "version": "2.1492",
- "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
- "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "ATC airport list is paged (120 a page, all 5,000 reachable). Satellites now show as icons with their coverage circle. Aircraft feed: failed circles are retried instead of leaving holes in the sky",
- "date": "2026-12-08"
+  "version": "2.1494",
+  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
+  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
+  "notes": "ATC airport list is paged (120 a page, all 5,000 reachable). Satellites now show as icons with their coverage circle. Aircraft feed: failed circles are retried instead of leaving holes in the sky",
+  "date": "2026-12-08"
 }
