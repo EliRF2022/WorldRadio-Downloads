@@ -1,7 +1,7 @@
 {
- "version": "2.1490",
+ "version": "2.1491",
  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
- "notes": "ATC list: the distance, frequency and feed-count tags no longer overlap the airport name and the distance is in miles. Home weather card: the high/low and the overnight low now follow your Fahrenheit setting",
+ "notes": "ATC list on the phone: the airport name and its country now sit on their own lines and stop being covered by the frequency, distance and feed-count tags",
  "date": "2026-12-08"
 }
