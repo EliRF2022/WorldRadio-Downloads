@@ -1,7 +1,7 @@
 {
-  "version": "2.1533",
+  "version": "2.1534",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Digital voice (DMR, D-Star, NXDN, YSF, P25, M17, FreeDV) no longer plays slow and deep. The receiver resamples every chain to 12000 Hz before sending, so the app now plays it at that rate and measures the incoming rate to be sure.",
+  "notes": "The DMR decoder now shows the full RadioID record for whoever is talking: callsign, full name, city, state and country, next to the talkgroup. Your receiver already looks every ID up on RadioID.net - the app now shows all of it instead of just the callsign and first name.",
   "date": "2026-12-12"
 }
