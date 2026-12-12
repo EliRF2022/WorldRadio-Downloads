@@ -1,7 +1,7 @@
 {
-  "version": "2.1532",
+  "version": "2.1533",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Weather maps get a layers menu (satellite, streets, terrain, dark, OpenStreetMap) plus place names and borders you can switch on and off. The SDR map and the radar map now show the state and country borders over the satellite photo. The temperature map now shows the wind as moving stream lines.",
+  "notes": "Digital voice (DMR, D-Star, NXDN, YSF, P25, M17, FreeDV) no longer plays slow and deep. The receiver resamples every chain to 12000 Hz before sending, so the app now plays it at that rate and measures the incoming rate to be sure.",
   "date": "2026-12-12"
 }
