@@ -1,7 +1,7 @@
 {
-  "version": "2.1534",
+  "version": "2.1537",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "The DMR decoder now shows the full RadioID record for whoever is talking: callsign, full name, city, state and country, next to the talkgroup. Your receiver already looks every ID up on RadioID.net - the app now shows all of it instead of just the callsign and first name.",
+  "notes": "Power button greys out when off and glows cyan when on. Quick-access frequencies doubled from 6 to 12 slots. The SDR header now shows a device status cluster: 6-bar network signal and battery level with percentage (real values on a phone, full/plugged on a PC).",
   "date": "2026-12-12"
 }
