@@ -1,7 +1,7 @@
 {
-  "version": "2.1537",
+  "version": "2.1538",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Power button greys out when off and glows cyan when on. Quick-access frequencies doubled from 6 to 12 slots. The SDR header now shows a device status cluster: 6-bar network signal and battery level with percentage (real values on a phone, full/plugged on a PC).",
+  "notes": "Fixes the SDR header battery/signal cluster being squeezed off-screen on narrow phones: the receiver name now truncates, the cluster keeps its size, and the version tag hides on small screens. Please update on the phone to see the status cluster.",
   "date": "2026-12-12"
 }
