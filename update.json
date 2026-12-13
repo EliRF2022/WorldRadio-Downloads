@@ -1,7 +1,7 @@
 {
-  "version": "2.1543",
+  "version": "2.1544",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Power button restored to the controls row (visible and tappable). A legacy script had moved it under the top tab bar once the clock pill beside it was removed in v2.1542. Date/time stays in the top header next to SDR Receiver, version centered. Please update on the phone and confirm the home pill reads v2.1543.",
-  "date": "2026-12-12"
+  "notes": "Fixes the SDR header (title/date/version/signal-battery) hiding under the top tab bar on Android: CSS clearance floor + never-shrink measure + bottom-aware bar measurement + scroll reset. Please update on the phone and confirm the home pill reads v2.1544 and the full header row shows under the tabs.",
+  "date": "2026-12-13"
 }
