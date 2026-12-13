@@ -1,7 +1,7 @@
 {
-  "version": "2.1553",
+  "version": "2.1554",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Chat fixes: bottom nav works while chat is open (HOME etc. now leave the chat instead of doing nothing), plus voice notes - mic button in the composer records up to 90s (room notes expire in 24h, private in 7 days, auto-deleted from server). Please update on the phone, confirm pill v2.1553, open Chat and try the bottom buttons + mic.",
+  "notes": "PC fix: bottom nav no longer covers the chat text box/Send button - the chat layer now ends exactly above the bottom bar while chat is open. Please update, confirm pill v2.1554, open Chat on PC and check the composer is fully visible above the menu.",
   "date": "2026-12-13"
 }
