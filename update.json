@@ -1,7 +1,7 @@
 {
-  "version": "2.1546",
+  "version": "2.1547",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Root cause found: a short-screen rule (max-height 760px) hid every SDR header child (title/date/version/signal-battery) on phones. Removed it (plus the meter crush beside it) - header now shows on Android at any height. Please update on the phone and confirm the home pill reads v2.1546 with the full header visible under the tabs.",
+  "notes": "Status cluster (date/time + signal bars + battery/charging) added to Home (by the version pill), Weather and Airport Frequencies headers, all sharing live updates. SDR header clock is now time-only. The Airports stat card now opens Airport Frequencies (was a dead tap), and button/stat text no longer spills out of its frame. Please update on the phone and confirm the home pill reads v2.1547.",
   "date": "2026-12-13"
 }
