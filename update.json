@@ -1,7 +1,7 @@
 {
-  "version": "2.1552",
+  "version": "2.1553",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Battery/signal clusters fixed on Android: they now start at app launch (previously only after opening the SDR page) and read the phone's real battery/signal via the native bridge first. Please update on the phone, confirm pill v2.1552, and check Home battery % + signal bars are live right away.",
+  "notes": "Chat fixes: bottom nav works while chat is open (HOME etc. now leave the chat instead of doing nothing), plus voice notes - mic button in the composer records up to 90s (room notes expire in 24h, private in 7 days, auto-deleted from server). Please update on the phone, confirm pill v2.1553, open Chat and try the bottom buttons + mic.",
   "date": "2026-12-13"
 }
