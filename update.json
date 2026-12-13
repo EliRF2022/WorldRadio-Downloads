@@ -1,7 +1,7 @@
 {
-  "version": "2.1556",
+  "version": "2.1557",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "SDR page: 'Share to chat' button under the frequency - tap it and the chat opens with a ready draft (frequency + mode + receiver) to send to the room or a private message. Please update, confirm pill v2.1556, tune the SDR and tap Share to chat.",
+  "notes": "SDR page: 'Share to chat' button under the frequency - tap it and the chat opens with a ready draft (frequency + mode + receiver) to send to the room or a private message. Please update, confirm pill v2.1557, tune the SDR and tap Share to chat.",
   "date": "2026-12-13"
 }
