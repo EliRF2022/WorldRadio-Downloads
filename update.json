@@ -1,7 +1,7 @@
 {
-  "version": "2.1548",
+  "version": "2.1549",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Time-only clocks everywhere: Home, Weather and Airport Frequencies headers drop the date, keeping 12-hour time + signal bars + battery/charging - same format as the SDR header. Please update on the phone and confirm the home pill reads v2.1548 with no dates in any header.",
+  "notes": "Android chat fix: WebView viewport is now responsive (was forcing desktop-width layout, squeezing the chat tiny/blank on phones) and the chat frame loads on first open at real size. Please update on the phone, confirm pill v2.1549, then open Chat - it should fill the screen.",
   "date": "2026-12-13"
 }
