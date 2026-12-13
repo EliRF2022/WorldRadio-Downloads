@@ -1,7 +1,7 @@
 {
-  "version": "2.1540",
+  "version": "2.1541",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "The battery/signal cluster now has its own slim row under the SDR title (right-aligned), so the crowded title row and top tab bar can't squeeze it out or cover it on phones. Please update on the phone and confirm the home pill reads v2.1540.",
+  "notes": "More air on the SDR page: extra space under the title header, wider gaps between the S-meter S/dB numbers and more margin around that long card, and the little clock is now a full date + 12-hour AM/PM local clock. Please update on the phone and confirm the home pill reads v2.1541.",
   "date": "2026-12-12"
 }
