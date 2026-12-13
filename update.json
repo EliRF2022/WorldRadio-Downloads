@@ -1,7 +1,7 @@
 {
-  "version": "2.1549",
+  "version": "2.1552",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Android chat fix: WebView viewport is now responsive (was forcing desktop-width layout, squeezing the chat tiny/blank on phones) and the chat frame loads on first open at real size. Please update on the phone, confirm pill v2.1549, then open Chat - it should fill the screen.",
+  "notes": "Battery/signal clusters fixed on Android: they now start at app launch (previously only after opening the SDR page) and read the phone's real battery/signal via the native bridge first. Please update on the phone, confirm pill v2.1552, and check Home battery % + signal bars are live right away.",
   "date": "2026-12-13"
 }
