@@ -1,7 +1,7 @@
 {
-  "version": "2.1547",
+  "version": "2.1548",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Status cluster (date/time + signal bars + battery/charging) added to Home (by the version pill), Weather and Airport Frequencies headers, all sharing live updates. SDR header clock is now time-only. The Airports stat card now opens Airport Frequencies (was a dead tap), and button/stat text no longer spills out of its frame. Please update on the phone and confirm the home pill reads v2.1547.",
+  "notes": "Time-only clocks everywhere: Home, Weather and Airport Frequencies headers drop the date, keeping 12-hour time + signal bars + battery/charging - same format as the SDR header. Please update on the phone and confirm the home pill reads v2.1548 with no dates in any header.",
   "date": "2026-12-13"
 }
