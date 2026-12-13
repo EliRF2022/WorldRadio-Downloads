@@ -1,7 +1,7 @@
 {
-  "version": "2.1539",
+  "version": "2.1540",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Fixes the battery/signal cluster not showing on Android: the top tab bar was covering the SDR header row on phones. The header clearance is now reactive - it re-pads automatically whenever the top bar grows. Please update on the phone.",
+  "notes": "The battery/signal cluster now has its own slim row under the SDR title (right-aligned), so the crowded title row and top tab bar can't squeeze it out or cover it on phones. Please update on the phone and confirm the home pill reads v2.1540.",
   "date": "2026-12-12"
 }
