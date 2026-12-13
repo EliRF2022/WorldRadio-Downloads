@@ -1,7 +1,7 @@
 {
-  "version": "2.1545",
+  "version": "2.1546",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Fixes the SDR header hiding under the top tab bar on Android: an independent watchdog now keeps panel headers padded below the tab bar whenever it moves (observer + poll), regardless of the main script's one-time measure. Please update on the phone and confirm the home pill reads v2.1545 with the full header row visible under the tabs.",
+  "notes": "Root cause found: a short-screen rule (max-height 760px) hid every SDR header child (title/date/version/signal-battery) on phones. Removed it (plus the meter crush beside it) - header now shows on Android at any height. Please update on the phone and confirm the home pill reads v2.1546 with the full header visible under the tabs.",
   "date": "2026-12-13"
 }
