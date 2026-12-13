@@ -1,7 +1,7 @@
 {
-  "version": "2.1541",
+  "version": "2.1542",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "More air on the SDR page: extra space under the title header, wider gaps between the S-meter S/dB numbers and more margin around that long card, and the little clock is now a full date + 12-hour AM/PM local clock. Please update on the phone and confirm the home pill reads v2.1541.",
+  "notes": "Header layout corrected: date/time (weekday, date/year, 12-hour AM/PM) right next to 'SDR Receiver' in the top row, signal/battery back in that same top row, version centered, clock pill by Power removed. Please update on the phone and confirm the home pill reads v2.1542.",
   "date": "2026-12-12"
 }
