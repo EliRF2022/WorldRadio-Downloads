@@ -1,7 +1,7 @@
 {
-  "version": "2.1538",
+  "version": "2.1539",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Fixes the SDR header battery/signal cluster being squeezed off-screen on narrow phones: the receiver name now truncates, the cluster keeps its size, and the version tag hides on small screens. Please update on the phone to see the status cluster.",
+  "notes": "Fixes the battery/signal cluster not showing on Android: the top tab bar was covering the SDR header row on phones. The header clearance is now reactive - it re-pads automatically whenever the top bar grows. Please update on the phone.",
   "date": "2026-12-12"
 }
