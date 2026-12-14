@@ -1,7 +1,9 @@
 {
   "version": "2.1558",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
+  "zip": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio-PC.zip",
+  "linux": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio-Linux.zip",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "v2.1558: ATC page filter tabs now wrap to a second row instead of running off the window, and the long 'About this page' text is collapsed behind an About button that opens on tap.",
+  "notes": "v2.1558: ATC page filter tabs wrap to a second row; About text behind an About button.",
   "date": "2026-12-14"
 }
