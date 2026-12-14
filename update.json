@@ -1,9 +1,7 @@
 {
-  "version": "2.1559",
+  "version": "2.1560",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
-  "zip": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio-PC.zip",
-  "linux": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio-Linux.zip",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "v2.1559: ATC page search bar restyled to match the airport cards.",
-  "date": "2026-12-14"
+  "notes": "Android local news fixed: phone now fetches the Hartsville Messenger + WBTW feeds directly, searches crime/police/council/school + Darlington County, all in parallel - local crime/headlines load in seconds like on PC. Version aligned to 2.1560 after the 2.1558/2.1559 ATC work. Please update, confirm pill v2.1560, open News and pick your town.",
+  "date": "2026-12-13"
 }
