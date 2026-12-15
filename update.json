@@ -1,7 +1,7 @@
 {
-  "version": "2.1564",
+  "version": "2.1565",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "SDR page now reads each radio's own settings: waterfall uses that receiver's published levels (hand-locks are per-receiver now, old global lock retired), KiwiSDR meter uses Kiwi's real dBm scale (readout says 'kiwi native dBm'), rig_skin OpenWebRX radios publish their own cal which is fetched at connect. Please update, confirm pill v2.1564, then test your Pi + any Kiwi.",
+  "notes": "KiwiSDR connections no longer drop every ~10 seconds: the app now sends the identity lines and dual-socket keepalive the real Kiwi client sends (verified live against the NZ KiwiSDR from the report - stayed up 45s+ vs dying at ~10s). Please update, confirm pill v2.1565, then sit on any KiwiSDR for a minute.",
   "date": "2026-12-13"
 }
