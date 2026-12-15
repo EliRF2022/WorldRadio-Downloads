@@ -1,7 +1,7 @@
 {
-  "version": "2.1563",
+  "version": "2.1564",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Fixed the always-visible 'Airports' back button on Airport Frequencies (now only shows inside an airport detail). SDR page gained HF Airports + Shortwave quick buttons - jump out, tap a frequency, land back on SDR listening; SDR return buttons keep your frequency. Please update, confirm pill v2.1563.",
+  "notes": "SDR page now reads each radio's own settings: waterfall uses that receiver's published levels (hand-locks are per-receiver now, old global lock retired), KiwiSDR meter uses Kiwi's real dBm scale (readout says 'kiwi native dBm'), rig_skin OpenWebRX radios publish their own cal which is fetched at connect. Please update, confirm pill v2.1564, then test your Pi + any Kiwi.",
   "date": "2026-12-13"
 }
