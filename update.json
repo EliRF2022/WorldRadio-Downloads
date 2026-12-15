@@ -1,7 +1,7 @@
 {
-  "version": "2.1560",
+  "version": "2.1561",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Android local news fixed: phone now fetches the Hartsville Messenger + WBTW feeds directly, searches crime/police/council/school + Darlington County, all in parallel - local crime/headlines load in seconds like on PC. Version aligned to 2.1560 after the 2.1558/2.1559 ATC work. Please update, confirm pill v2.1560, open News and pick your town.",
+  "notes": "New HF Oceanic ATC + VOLMET section in Airport Frequencies (91 frequencies, ICAO NAT families + Pacific sets + VOLMET weather). Tap any frequency to tune your receiver on USB. Please update, confirm pill v2.1561, scroll down in Airport Frequencies and tap one.",
   "date": "2026-12-13"
 }
