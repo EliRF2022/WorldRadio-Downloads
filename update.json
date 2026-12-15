@@ -1,7 +1,7 @@
 {
-  "version": "2.1561",
+  "version": "2.1562",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "New HF Oceanic ATC + VOLMET section in Airport Frequencies (91 frequencies, ICAO NAT families + Pacific sets + VOLMET weather). Tap any frequency to tune your receiver on USB. Please update, confirm pill v2.1561, scroll down in Airport Frequencies and tap one.",
+  "notes": "HF Oceanic ATC is now its own page (Home card + HF button in Airport Frequencies) - fixes it covering/squeezing the airport list. Own scrolling page, back button to Airports, tap-to-tune unchanged. Please update, confirm pill v2.1562.",
   "date": "2026-12-13"
 }
