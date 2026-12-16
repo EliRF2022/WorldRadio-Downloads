@@ -1,7 +1,7 @@
 {
-  "version": "2.1572",
+  "version": "2.1579",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "S-meter moved under the mode buttons (frequency -> modes -> S-meter -> spectrum/waterfall). Menu (hamburger) gained an S-meter style choice: Bar (current LED bar) or Analog (arc gauge with needle), persisted per device. Please update, confirm pill v2.1572, try both from the menu.",
+  "notes": "Analog S-meter restyled after the backlit vintage reference: warm amber faceplate, glowing segmented arc (green/amber/red), sparse S 1 3 5 7 9 +30 +60 labels inside the bezel, SIGNAL caption. Bar meter untouched. Also fixed a corrupted SDR script tag found in testing (2.1573-2.1578 never shipped). Please update, confirm pill v2.1579, try Analog from the menu with a receiver connected.",
   "date": "2026-12-13"
 }
