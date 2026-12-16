@@ -1,7 +1,7 @@
 {
-  "version": "2.1569",
+  "version": "2.1570",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Aircraft fetch errors now show the exact reason (e.g. http 429) in the toast, plus a one-shot direct adsb.fi fallback attempt after a native failure. Please install THIS build on the phone, confirm pill v2.1569, pan to another state and read the toast back to us (centre+count, or the failure reason).",
+  "notes": "Fixed the Android 'Java bridge method cannot be invoked on a non-injected object' aircraft error: the native fetcher is now called with the bridge object as its receiver (captured before the JS merge, recursion-guarded). Please install on the phone, confirm pill v2.1570, pan elsewhere and read the toast (expect N aircraft - native - lat,lon).",
   "date": "2026-12-13"
 }
