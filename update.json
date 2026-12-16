@@ -1,7 +1,7 @@
 {
-  "version": "2.1591",
+  "version": "2.1592",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Scan bar + waterfall floor/top sliders + Auto level/Auto/Reset + Squelch + Volume moved under the waterfall, as one tight cluster (waterfall -> SCAN FAVS -> sliders -> squelch -> volume -> recorder). Please update, confirm pill v2.1591.",
+  "notes": "Spacer gap added under the S-meter (18px bottom margin): clear space between the meter numbers and the quick-favourite preset buttons below. Please update, confirm pill v2.1592.",
   "date": "2026-12-13"
 }
