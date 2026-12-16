@@ -1,7 +1,7 @@
 {
-  "version": "2.1586",
+  "version": "2.1591",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Analog S-meter is now a true Cobra-style needle gauge (single arc scale, ticks, cream needle with pivot - no LED segments). Bar meter untouched; in analog mode the whole bar assembly incl. scale labels is fully hidden. Please update, confirm pill v2.1586, try Analog from the menu.",
+  "notes": "Scan bar + waterfall floor/top sliders + Auto level/Auto/Reset + Squelch + Volume moved under the waterfall, as one tight cluster (waterfall -> SCAN FAVS -> sliders -> squelch -> volume -> recorder). Please update, confirm pill v2.1591.",
   "date": "2026-12-13"
 }
