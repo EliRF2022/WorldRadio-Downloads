@@ -1,7 +1,7 @@
 {
-  "version": "2.1568",
+  "version": "2.1569",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Android bridge fix: native fetchAir is now captured before the JS shim merge overwrote it; far pans reset fetch backoff; the aircraft toast shows the fetched centre coordinates; native OpenSky fallback if adsb.fi refuses. Please update, confirm pill v2.1568, pan to another state and read the toast (count - native - lat,lon).",
+  "notes": "Aircraft fetch errors now show the exact reason (e.g. http 429) in the toast, plus a one-shot direct adsb.fi fallback attempt after a native failure. Please install THIS build on the phone, confirm pill v2.1569, pan to another state and read the toast back to us (centre+count, or the failure reason).",
   "date": "2026-12-13"
 }
