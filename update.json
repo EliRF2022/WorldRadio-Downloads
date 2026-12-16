@@ -1,7 +1,7 @@
 {
-  "version": "2.1579",
+  "version": "2.1586",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Analog S-meter restyled after the backlit vintage reference: warm amber faceplate, glowing segmented arc (green/amber/red), sparse S 1 3 5 7 9 +30 +60 labels inside the bezel, SIGNAL caption. Bar meter untouched. Also fixed a corrupted SDR script tag found in testing (2.1573-2.1578 never shipped). Please update, confirm pill v2.1579, try Analog from the menu with a receiver connected.",
+  "notes": "Analog S-meter is now a true Cobra-style needle gauge (single arc scale, ticks, cream needle with pivot - no LED segments). Bar meter untouched; in analog mode the whole bar assembly incl. scale labels is fully hidden. Please update, confirm pill v2.1586, try Analog from the menu.",
   "date": "2026-12-13"
 }
