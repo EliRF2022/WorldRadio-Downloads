@@ -1,7 +1,7 @@
 {
-  "version": "2.1567",
+  "version": "2.1568",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Planes refresh wherever you pan now: the poll loop is actually started (was never called), fetches are single-flight (no burst rate-limits), stale home-area planes clear on failed far-area fetches, and radius follows your viewport. Verified live vs adsb.fi (pan to Texas refreshed, glide + poll confirmed). Please update, confirm pill v2.1567.",
+  "notes": "Android bridge fix: native fetchAir is now captured before the JS shim merge overwrote it; far pans reset fetch backoff; the aircraft toast shows the fetched centre coordinates; native OpenSky fallback if adsb.fi refuses. Please update, confirm pill v2.1568, pan to another state and read the toast (count - native - lat,lon).",
   "date": "2026-12-13"
 }
