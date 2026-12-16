@@ -1,7 +1,7 @@
 {
-  "version": "2.1566",
+  "version": "2.1567",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Local news cards now say Local (was guessed World from headline keywords); airplanes glide between updates (the animation loop was never started), refresh every 15s on adsb.fi (was 3-min adsb.lol cadence), and panning the map refetches automatically (the move handler never called it - toggling the button was the workaround). Please update, confirm pill v2.1566.",
+  "notes": "Planes refresh wherever you pan now: the poll loop is actually started (was never called), fetches are single-flight (no burst rate-limits), stale home-area planes clear on failed far-area fetches, and radius follows your viewport. Verified live vs adsb.fi (pan to Texas refreshed, glide + poll confirmed). Please update, confirm pill v2.1567.",
   "date": "2026-12-13"
 }
