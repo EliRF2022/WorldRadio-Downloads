@@ -1,7 +1,7 @@
 {
-  "version": "2.1571",
+  "version": "2.1572",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "The FAVS button in the scan bar under the S-meter now matches its neighbours (it was missing its CSS rule and rendered in plain browser style). Please update, confirm pill v2.1571.",
+  "notes": "S-meter moved under the mode buttons (frequency -> modes -> S-meter -> spectrum/waterfall). Menu (hamburger) gained an S-meter style choice: Bar (current LED bar) or Analog (arc gauge with needle), persisted per device. Please update, confirm pill v2.1572, try both from the menu.",
   "date": "2026-12-13"
 }
