@@ -1,7 +1,7 @@
 {
-  "version": "2.1595",
+  "version": "2.1596",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Home page grid reorganized: dense packing, interleaved wide/normal cards, Airport Frequencies now wide. No empty gaps. Please update, confirm pill v2.1595.",
-  "date": "2026-12-13"
+  "notes": "Main app script restored, Bridge shim fixed, safety nets added. 7624 stations + 1442 SDRs load correctly. Please update, confirm pill v2.1596.",
+  "date": "2026-12-16"
 }
