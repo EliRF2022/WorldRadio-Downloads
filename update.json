@@ -1,7 +1,7 @@
 {
-  "version": "2.1593",
+  "version": "2.1594",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Frequency limit raised to 20 GHz (was 6 GHz). Supports ON0LLV 10.3685 GHz and future hardware. Try entering 10368500000 in direct frequency entry.",
+  "notes": "Bottom nav: ATC replaced with SDR RADIO. New order: BACK, HOME, MAP, NEWS, WEATHER, SDR, CHAT. Please update, confirm pill v2.1594.",
   "date": "2026-12-13"
 }
