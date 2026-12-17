@@ -1,7 +1,7 @@
 {
-  "version": "2.1594",
+  "version": "2.1595",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Bottom nav: ATC replaced with SDR RADIO. New order: BACK, HOME, MAP, NEWS, WEATHER, SDR, CHAT. Please update, confirm pill v2.1594.",
+  "notes": "Home page grid reorganized: dense packing, interleaved wide/normal cards, Airport Frequencies now wide. No empty gaps. Please update, confirm pill v2.1595.",
   "date": "2026-12-13"
 }
