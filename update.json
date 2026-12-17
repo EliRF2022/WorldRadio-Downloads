@@ -1,7 +1,7 @@
 {
-  "version": "2.1592",
+  "version": "2.1593",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Spacer gap added under the S-meter (18px bottom margin): clear space between the meter numbers and the quick-favourite preset buttons below. Please update, confirm pill v2.1592.",
+  "notes": "Frequency limit raised to 20 GHz (was 6 GHz). Supports ON0LLV 10.3685 GHz and future hardware. Try entering 10368500000 in direct frequency entry.",
   "date": "2026-12-13"
 }
