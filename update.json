@@ -1,7 +1,7 @@
 {
-  "version": "2.1594.1",
+  "version": "2.1598",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Home page grid reorganized: dense packing, zero gaps. Airport Frequencies wide. All v2.1594 features preserved. Please update, confirm pill v2.1594.1.",
-  "date": "2026-12-16"
+  "notes": "Fix: power switch insertBefore crash on SDR page. Version v2.1598.",
+  "date": "2026-12-18"
 }
