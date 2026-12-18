@@ -1,7 +1,7 @@
 {
-  "version": "2.1601",
+  "version": "2.1602",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Windows .exe ROOT index.html synced with Android/Linux. Unified version v2.1601 across all platforms.",
+  "notes": "Removed LOGS button from Android bottom nav. Unified version v2.1602 across all platforms.",
   "date": "2026-12-18"
 }
