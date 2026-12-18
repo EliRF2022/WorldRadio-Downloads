@@ -1,7 +1,7 @@
 {
-  "version": "2.1598.1",
+  "version": "2.1599.1",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Bottom nav SDR/TV/Logs buttons fixed on Android. Version v2.1598.1.",
+  "notes": "Logs button added to config gear menu and SDR menu. Version v2.1599.1.",
   "date": "2026-12-18"
 }
