@@ -1,7 +1,7 @@
 {
-  "version": "2.1600",
+  "version": "2.1601",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Logs button in home page gear menu (Settings sheet). Unified version v2.1600 across all platforms.",
+  "notes": "Windows .exe ROOT index.html synced with Android/Linux. Unified version v2.1601 across all platforms.",
   "date": "2026-12-18"
 }
