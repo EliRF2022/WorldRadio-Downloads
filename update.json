@@ -2,6 +2,6 @@
   "version": "2.1599.1",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Logs button added to config gear menu and SDR menu. Version v2.1599.1.",
+  "notes": "Logs button moved to home page gear menu (Settings sheet). Version v2.1599.1.",
   "date": "2026-12-18"
 }
