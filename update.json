@@ -1,7 +1,7 @@
 {
-  "version": "2.1598",
+  "version": "2.1598.1",
   "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
   "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Fix: power switch insertBefore crash on SDR page. Version v2.1598.",
+  "notes": "Bottom nav SDR/TV/Logs buttons fixed on Android. Version v2.1598.1.",
   "date": "2026-12-18"
 }
