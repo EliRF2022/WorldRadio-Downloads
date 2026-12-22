@@ -1,7 +1,4 @@
 {
-  "version": "2.1602",
-  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
-  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Removed LOGS button from Android bottom nav. Unified version v2.1602 across all platforms.",
-  "date": "2026-12-18"
+  "version": "v2.1603",
+  "url": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1603/WorldRadio.apk"
 }
