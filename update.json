@@ -1,1 +1,7 @@
-{"version":"v2.1604","url":"https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1604/WorldRadio.apk"}
+{
+  "version": "2.1605",
+  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
+  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
+  "notes": "Unified version v2.1605 across all platforms (APK, PC zip, Linux zip).",
+  "date": "2026-12-23"
+}
