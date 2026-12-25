@@ -1,7 +1,7 @@
 {
-  "version": "2.1609",
-  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio.apk",
-  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest",
-  "notes": "Unified version v2.1609 across all platforms (APK, PC zip, Linux zip). SDR slice-based tuning with edge-chase, device status bar (signal + battery), header date+12h clock, share-to-chat button, ATC filter tabs wrap on small screens, About collapsed behind button.",
-  "date": "2026-12-24"
+  "version": "2.1611",
+  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1611/WorldRadio.apk",
+  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/tag/v2.1611",
+  "notes": "v2.1611: SDR mode buttons gray out when the radio is off, and light up in the radio actual mode when connected. Root files synced.",
+  "date": "2026-12-25"
 }
