@@ -1,7 +1,7 @@
 {
- "version": "2.1616",
- "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1616/WorldRadio.apk",
- "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/tag/v2.1616",
- "notes": "v2.1616: DNR (Deep Noise Reduction / RNNoise) and Notch status pills now show on top of the frequency numbers",
+ "version": "2.1617",
+ "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1617/WorldRadio.apk",
+ "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/tag/v2.1617",
+ "notes": "v2.1617: digital modes moved from crowded buttons to a single DIG dropdown in the frequency frame",
  "date": "2026-12-26"
 }
