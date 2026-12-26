@@ -1,7 +1,7 @@
 {
-  "version": "2.1611",
-  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1611/WorldRadio.apk",
-  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/tag/v2.1611",
-  "notes": "v2.1611: SDR mode buttons gray out when the radio is off, and light up in the radio actual mode when connected. Root files synced.",
-  "date": "2026-12-25"
+  "version": "2.1615",
+  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1615/WorldRadio.apk",
+  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/tag/v2.1615",
+  "notes": "v2.1615: fix FM/WFM mode switching - send secondary_mod only when coming from digital mode, so analog switches now reach the radio",
+  "date": "2026-12-26"
 }
