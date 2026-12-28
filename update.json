@@ -1,7 +1,7 @@
 {
- "version": "2.1616",
- "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1616/WorldRadio.apk",
- "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/tag/v2.1616",
- "notes": "v2.1616: DNR (Deep Noise Reduction / RNNoise) and Notch status pills now show on top of the frequency numbers",
- "date": "2026-12-26"
+ "version": "2.1629",
+ "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1629/WorldRadio.apk",
+ "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/tag/v2.1629",
+ "notes": "v2.1629: wider frequency display card, version bump",
+ "date": "2026-12-27"
 }
