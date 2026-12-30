@@ -8,7 +8,7 @@ The app itself. **Binaries only** — the source stays private.
 | **Windows PC** (WebView2) | [WorldRadio-PC.zip](https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio-PC.zip) |
 | **Linux** | [WorldRadio-Linux.zip](https://github.com/EliRF2022/WorldRadio-Downloads/releases/latest/download/WorldRadio-Linux.zip) |
 
-Latest version: **v2.1639**
+Latest version: **v2.1640**
 
 ## Install
 
