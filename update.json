@@ -1,0 +1,7 @@
+{
+  "version": "2.1654",
+  "apk": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/download/v2.1654/WorldRadio.apk",
+  "page": "https://github.com/EliRF2022/WorldRadio-Downloads/releases/tag/v2.1654",
+  "notes": "v2.1654: Nearby card shows name OR frequency, not both (fixes duplicate display bug in SDR nearby favourites)",
+  "date": "2026-12-31"
+}
